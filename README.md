@@ -1,11 +1,20 @@
-Modul Utama FMS — Facility Management System Mengelola seluruh siklus peralatan dan fasilitas medis, meliputi:
+# FMS GA MHBD
 
-Asset Management — Pencatatan data aset lengkap beserta riwayat perawatan Preventive Maintenance — Penjadwalan PM otomatis dengan kalkulasi periode (harian, mingguan, bulanan, tahunan), pembuatan jadwal berikutnya otomatis setelah PM selesai, dan pencatatan parameter teknis Corrective Maintenance — Pelaporan kerusakan dan tindak perbaikan dengan tracking status Daily Inspection — Pencatatan inspeksi harian per shift dengan parameter kondisi alat Uji Fungsi System — Pengujian fungsi peralatan dengan parameter dan standar per kategori alat Tools Kit Engineering — Pengelolaan inventaris peralatan teknisi beserta stok opname Logistik Teknik — Manajemen barang masuk/keluar dengan perhitungan stok akhir otomatis Facility Audit — Pencatatan temuan audit dan pemantauan status tindak lanjut
+**Facility Management & General Affairs**  
+Mayapada Hospital Bandung
 
-GA — General Affairs Mendukung kegiatan operasional umum departemen termasuk pemantauan aktivitas harian, pengelolaan kendaraan dinas, dan kebutuhan administrasi fasilitas. K3L — Kesehatan, Keselamatan Kerja & Lingkungan Modul pengawasan dan pemantauan aspek K3L di lingkungan rumah sakit, mencakup supervisi keselamatan dan monitoring indikator lingkungan.
+Integrated digital platform for managing facility operations, general affairs, safety, and supporting services.
 
-Fitur Sistem
+### Main Features
+- Facility & Engineering Management
+- General Affairs Management
+- Occupational Health & Safety (K3)
+- Environmental Management (K3L)
+- Asset & Maintenance Monitoring
+- Operational Dashboard & Reporting
 
-Dashboard real-time — Ringkasan KPI meliputi total aset, capaian PM, inspection rate, dan critical alert Role-based access control — Pembatasan akses menu per pengguna berdasarkan role (Super Admin, Admin, Operator) Auto-login via Google Account — Kemudahan login bagi Admin menggunakan akun Google aktif Pencatatan parameter terstruktur — Setiap PM, inspeksi, dan uji fungsi mencatat parameter teknis sesuai standar per kategori alat Report & Export — Ekspor data ke Excel dan PDF langsung dari aplikasi Barcode scanning — Identifikasi aset melalui kode barcode/QR Grafik capaian — Visualisasi pencapaian PM dan inspeksi bulanan sepanjang tahun
+### Platform
+Web-based application with integrated digital monitoring and management.
 
-Teknologi KomponenTeknologiPlatformGoogle Apps Script (Web App)DatabaseGoogle SheetsFrontendHTML, CSS, JavaScript (SPA)AutentikasiSession-based via CacheService + Google SSOAksesWeb browser (desktop & mobile)
+**© 2026 Mayapada Hospital Bandung**  
+*FMS GA – Digital Operational Management*
